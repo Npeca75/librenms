@@ -369,6 +369,7 @@ Route::middleware(['auth'])->group(function (): void {
         Route::get('wireless', [Device\Tabs\WirelessController::class, 'index'])->name('wireless')->whereNumber('device');
         Route::get('routing', [Device\Tabs\RoutingController::class, 'index'])->name('routing')->whereNumber('device');
         Route::prefix('routing')->name('routing.')->group(function (): void {
+            Route::get('addr', Device\Tabs\Routing\AddrController::class)->name('addr');
             Route::get('bgp', Device\Tabs\Routing\BgpController::class)->name('bgp');
             Route::get('cef', Device\Tabs\Routing\CefController::class)->name('cef');
             Route::get('cisco-otv', Device\Tabs\Routing\CiscoOtvController::class)->name('cisco-otv');
