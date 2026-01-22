@@ -13,5 +13,10 @@ discovery:
             - .1.3.6.1.4.1.232.9.4.12
             - .1.3.6.1.4.1.232.9.4.13
 mib_dir: hp
+ports:
+    exclude:
+        ifDescr:
+            - veth
+
 ignore_mount_regexp:
     - '#^[^/]+ on /#' # Ignore linux synthetic mounts via CPQHOST-MIB
