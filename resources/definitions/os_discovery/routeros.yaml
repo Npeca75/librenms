@@ -273,6 +273,8 @@ modules:
                     group: LTE
                     index: 'mtxrLTEModemSessionUptime.{{ $index }}'
         count:
+            options:
+                skip_value_lt: 1
             data:
                 -
                     oid: MIKROTIK-MIB::mtxrDHCPLeaseCount
