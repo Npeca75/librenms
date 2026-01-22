@@ -37,6 +37,7 @@ class RoutingTabs extends BladeComponent
 {
     /** @var array<string, string> */
     private const array RELATIONS = [
+        'addr' => $device->ipv4()->count() + $device->ipv6()->count(),
         'bgp' => 'bgppeers',
         'ospf' => 'ospfInstances',
         'ospfv3' => 'ospfv3Instances',
@@ -157,6 +158,7 @@ class RoutingTabs extends BladeComponent
     public static function getTabLabels(): array
     {
         return [
+            'addr' => __('Addresses'),
             'ipsec-tunnels' => __('IPSEC Tunnels'),
             'bgp' => __('BGP'),
             'cef' => __('CEF'),
