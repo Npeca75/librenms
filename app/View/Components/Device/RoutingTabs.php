@@ -37,7 +37,7 @@ class RoutingTabs extends BladeComponent
 {
     /** @var array<string, string> */
     private const array RELATIONS = [
-        'addr' => $device->ipv4()->count() + $device->ipv6()->count(),
+#        'addr' => $device->ipv4()->count() + $device->ipv6()->count(),
         'bgp' => 'bgppeers',
         'ospf' => 'ospfInstances',
         'ospfv3' => 'ospfv3Instances',
