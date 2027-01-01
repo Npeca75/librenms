@@ -157,11 +157,8 @@ class RoutingTabs extends BladeComponent
     public static function getTabLabels(): array
     {
         return [
-<<<<<<< HEAD
-=======
             'addr' => __('Addresses'),
             'ipsec-tunnels' => __('IPSEC Tunnels'),
->>>>>>> 755b267f4e (priv)
             'bgp' => __('BGP'),
             'cef' => __('CEF'),
             'ospf' => __('OSPF'),
